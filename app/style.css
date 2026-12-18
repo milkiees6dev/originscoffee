@@ -113,7 +113,7 @@ footer nav{order:3;width:100%}
 #home{min-height:max(680px,100svh);padding:106px var(--pad) 98px;align-items:flex-end}
 .scene{object-position:77% center}
 #home:after{background:linear-gradient(#0f0904a6,transparent 22%,#10090470 43%,#110b06db 76%,#0d0805dc)}
-.scene:first-child{height:73%;object-position:87% center;mask-image:linear-gradient(black 70%,transparent)}
+.scene:first-child{width:120%;left:-10%;height:53%;object-position:50% 84%;mask-image:linear-gradient(black 69%,transparent 100%)}
 h1{font-size:21.5vw;margin:18px 0 4px}
 em{font-size:10vw}
 .eyebrow,.label{font-size:10px}
@@ -142,7 +142,7 @@ figcaption{margin:0;font-size:26px}
 footer nav{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.detail{aspect-ratio:760/504}.collage img+img{aspect-ratio:1} @media(min-width:761px){h1{font-size:clamp(95px,11.1vw,216px)}.scene:first-child{object-position:42% center}}
+.detail{aspect-ratio:760/504}.collage img+img{aspect-ratio:1} @media(min-width:761px){h1{font-size:clamp(95px,11.1vw,216px)}.scene:first-child{left:auto;right:-7%;width:69%;object-position:50% 68%;mask-image:linear-gradient(90deg,transparent,#000 38%)}}
 
 .logo{display:inline-flex;align-items:center;gap:12px;vertical-align:middle}
 .seal{display:block;flex:none;width:56px;aspect-ratio:1;border-radius:50%;overflow:hidden}
