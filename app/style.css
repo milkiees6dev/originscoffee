@@ -113,7 +113,7 @@ footer nav{order:3;width:100%}
 #home{min-height:max(680px,100svh);padding:106px var(--pad) 98px;align-items:flex-end}
 .scene{object-position:77% center}
 #home:after{background:linear-gradient(#0f0904a6,transparent 22%,#10090470 43%,#110b06db 76%,#0d0805dc)}
-.scene:first-child{width:120%;left:-10%;height:53%;object-position:50% 84%;mask-image:linear-gradient(black 69%,transparent 100%)}
+.scene:first-child{max-width:none;width:120%;left:-10%;right:auto;height:53%;object-position:50% 73%;mask-image:linear-gradient(black 69%,transparent 100%)}
 h1{font-size:21.5vw;margin:18px 0 4px}
 em{font-size:10vw}
 .eyebrow,.label{font-size:10px}
