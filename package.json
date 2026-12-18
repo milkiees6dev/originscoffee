@@ -4,7 +4,8 @@
   "description": "",
   "scripts": {
     "build": "next build --webpack",
-    "dev": "next dev --webpack"
+    "dev": "next dev --webpack",
+    "pages": "node pages.mjs"
   },
   "keywords": [],
   "author": "",

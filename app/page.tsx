@@ -3,6 +3,7 @@ import {useState,useEffect,useRef} from 'react'
 import {ArrowUpRight,ArrowRight,ArrowLeft,ArrowDown,Instagram,Menu,X,MapPin,Clock,Phone,CakeSlice,ArrowUp} from 'lucide-react'
 import {motion,MotionConfig} from 'framer-motion'
 
+const photos=process.env.NEXT_PUBLIC_PHOTOS || ''
 const instagram='https://www.instagram.com/origins_coffee_shop/'
 const placeId='ChIJcRURIQBfy0AR3KK3I2HJcSs'
 const placeCid='3130504635047453404'
@@ -11,8 +12,8 @@ const mapLink='https://www.google.com/maps/search/?api=1&query='+mapQuery+'&quer
 const ids=['home','menu','kitchen','cakes','about','visit']
 const slides=['hero','facade','terrace','reading']
 const prices=[30,45,50,55,60,55,45,45,60,75,70,65]
-function Logo(){return <a className="logo" href="#home"><span className="seal"><img src="/origins-logo.webp" alt="" width="800" height="800"/></span><span>ORIGINS<small>COFFEE SHOP</small></span></a>}
-function photo(n:number|string,alt='',className=''){return <img loading="lazy" className={className} src={'/'+n+'.webp'} alt={alt}/>}
+function Logo(){return <a className="logo" href="#home"><span className="seal"><img src={photos+'/origins-logo.webp'} alt="" width="800" height="800"/></span><span>ORIGINS<small>COFFEE SHOP</small></span></a>}
+function photo(n:number|string,alt='',className=''){return <img loading="lazy" className={className} src={photos+'/'+n+'.webp'} alt={alt}/>}
 function Social(){return <a className="social" href={instagram} target="_blank" rel="noopener noreferrer"><Instagram size={19}/> @origins_coffee_shop <ArrowUpRight size={17}/></a>}
 export default function Page(){
 const [lang,setLang]=useState('RU'),[slide,change]=useState(0),[cat,choose]=useState(0),[open,toggle]=useState(false),[cake,setCake]=useState(0),[active,mark]=useState('home')
@@ -45,7 +46,7 @@ return <MotionConfig reducedMotion="user">
 </header>
 <main>
 <section id="home">
-{slides.map((s,i)=><img key={s} fetchPriority={i===0?'high':'low'} src={'/'+s+'.webp'} className={'scene '+(slide===i?'visible':'')} alt=""/>)}
+{slides.map((s,i)=><img key={s} fetchPriority={i===0?'high':'low'} src={photos+'/'+s+'.webp'} className={'scene '+(slide===i?'visible':'')} alt=""/>)}
 <motion.div className="copy" initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{duration:.85}}>
 <div className="eyebrow"><MapPin size={16}/> {t('Бельцы, Молдова','Bălți, Moldova')}</div>
 <h1>ORIGINS</h1>

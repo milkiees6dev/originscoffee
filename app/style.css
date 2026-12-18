@@ -153,17 +153,17 @@ header.dark .seal{width:48px}
 @media(max-width:370px){header .logo{font-size:20px}header .seal,header.dark .seal{width:34px}header>div:last-child{gap:10px}.langs button+button:before{margin:0 4px}}
 
 .track div{width:25%}
-.collage img+img,.gridpics img[src="/reading.webp"]{object-position:50% 90%}
-.detail,.gridpics img[src="/terrace.webp"]{object-position:50% 85%}
+.collage img+img,.gridpics img[src$="/reading.webp"]{object-position:50% 90%}
+.detail,.gridpics img[src$="/terrace.webp"]{object-position:50% 85%}
 @media(min-width:761px){
   .scene:not(:first-child){left:auto;width:63%;mask-image:linear-gradient(90deg,transparent,#000 42%);object-position:50% 58%}
-  .scene[src="/terrace.webp"],.scene[src="/reading.webp"]{object-position:50% 88%}
+  .scene[src$="/terrace.webp"],.scene[src$="/reading.webp"]{object-position:50% 88%}
 }
 @media(max-width:760px){
   .scene:not(:first-child){height:65%;object-position:50% 75%;mask-image:linear-gradient(black 60%,transparent)}
-  .scene[src="/facade.webp"]{object-position:50% 54%}
+  .scene[src$="/facade.webp"]{object-position:50% 54%}
 }
-img[src="/espresso.webp"]{object-position:50% 85%}
+img[src$="/espresso.webp"]{object-position:50% 85%}
 :lang(ru) h2{font-size:clamp(48px,5.7vw,120px)} @media(max-width:760px){:lang(ru) h2{font-size:12vw}}
 
 #visit{gap:6vw;grid-template-columns:repeat(2,minmax(0,1fr))}
